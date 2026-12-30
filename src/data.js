@@ -10,7 +10,7 @@ export const roles = [
   ['Programmer analyst', 'I find out what people need, then build it. At the airport, I gathered requirements from teams like finance, communications, and grounds and parking, and turned them into features and fixes. On my capstone, I did the same for a client and built the whole backend.'],
   ['Software developer', 'I built the entire backend of a system that a repair company uses today, in Node.js and Express. Before that, I built the first version of an expense app in C# and ASP.NET at the airport. It launched after I left.'],
   ['Systems analyst', 'My capstone client had used the same system since 2005. I turned their updated workflow into requirements that my team could build from, then walked them through our design decisions. At the airport, I connected a new app to Oracle ERP through MuleSoft APIs.'],
-  ['Data analyst', 'I know what sits behind the numbers. I oversaw the move of 15 tables and thousands of records from Microsoft Access to MySQL, and wrote the SQL and validation rules that keep the data accurate. I’ve also completed courses in Power BI, Excel and Databricks.'],
+  ['Data analyst', 'I know what sits behind the numbers. I oversaw the move of 15 tables and thousands of records from Microsoft Access to MySQL, and wrote the SQL and validation rules that keep the data accurate. At the airport, I formatted parking and flight data in Excel and turned it into Power BI charts for reporting.'],
   ['IT analyst', 'I spent over a year on the airport’s corporate IT team. I resolved ServiceNow tickets for user access, websites and SaaS tools, and built website widgets so the communications team could update content without waiting on IT.'],
 ]
 
@@ -46,17 +46,17 @@ export const jobs = [
       'Gathered requirements from various teams, including finance, communications, airport operations, airport experience, and grounds and parking, and turned them into features and fixes.',
       'Participated in three rounds of user acceptance testing with multiple testers, refining the expense app based on their feedback.',
       'Integrated MuleSoft APIs with Oracle ERP and validated transaction data, keeping expense processing and reporting accurate.',
+      'Extracted parking and flight data, formatted it in Excel, and built graphs and charts in Power BI for reporting.',
       'Secured the app with Azure Active Directory sign-in and role-based access.',
       'Resolved ServiceNow tickets across user access, corporate websites and SaaS tools, following ITIL-aligned incident and change management.',
       'Created job board and news widgets in DNN CMS, so communications staff could update site content without waiting on IT.',
-      'Wrote technical and user documentation that was later used to train interns and new hires.',
+      'Mentored interns directly, and wrote technical and user documentation that was later used to train interns and new hires.',
     ],
   },
 ]
 
 const YYC = ['experience', 'See my experience']
 const PR = ['projects', 'See my projects']
-const ED = ['education', 'See my courses']
 
 export const skills = [
   ['SQL', 'I wrote the queries, stored procedures and validation rules that keep Al Nasera’s job data accurate.', YYC],
@@ -71,8 +71,8 @@ export const skills = [
   ['User acceptance testing', 'I took part in three rounds of testing on the expense app and refined it based on the feedback.', YYC],
   ['Data migration', 'I oversaw the move of 15 tables from Microsoft Access to MySQL. We verified it with record reviews and spot checks.', YYC],
   ['Data modeling', 'I led the team that replaced Al Nasera’s overlapping records with a normalized data model.', YYC],
-  ['Power BI', 'I completed a course covering dashboards, data models and DAX.', ED],
-  ['Excel', 'I completed a course on data analysis with pivot tables.', ED],
+  ['Power BI', 'I turned the airport’s parking and flight data into graphs and charts for reporting. I’ve also completed a course covering dashboards, data models and DAX.', YYC],
+  ['Excel', 'I formatted parking and flight data in Excel at the airport, ready for Power BI. I’ve also completed a course on data analysis with pivot tables.', YYC],
   ['Python', 'I used Python for the cloud functions in two apps and for my museum database application.', PR],
   ['Java', 'I used Java for my airline reservation system and my staff scheduler.', PR],
   ['Documentation', 'I wrote technical and user guides at the airport that were later used to train interns and new hires.', YYC],
